@@ -146,6 +146,7 @@ Repository to solve leetcode problems and concepts
 | [0258-add-digits](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0258-add-digits/) | Easy |
 | [0509-fibonacci-number](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0509-fibonacci-number/) | Easy |
 | [0877-stone-game](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0877-stone-game/) | Medium |
+| [1201-ugly-number-iii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1201-ugly-number-iii/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -285,6 +286,7 @@ Repository to solve leetcode problems and concepts
 | [0278-first-bad-version](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0852-peak-index-in-a-mountain-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
+| [1201-ugly-number-iii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2540-minimum-common-value](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2540-minimum-common-value/) | Easy |
@@ -362,6 +364,7 @@ Repository to solve leetcode problems and concepts
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0258-add-digits/) | Easy |
+| [1201-ugly-number-iii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1201-ugly-number-iii/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Trie
@@ -425,9 +428,26 @@ Repository to solve leetcode problems and concepts
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1201-ugly-number-iii/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0202-happy-number](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0202-happy-number/) | Easy |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1201-ugly-number-iii/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1201-ugly-number-iii/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
