@@ -108,6 +108,7 @@ Repository to solve leetcode problems and concepts
 | [2839-check-if-strings-can-be-made-equal-with-operations-i](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2839-check-if-strings-can-be-made-equal-with-operations-i/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3968-maximum-manhattan-distance-after-all-moves/) | Medium |
@@ -195,6 +196,7 @@ Repository to solve leetcode problems and concepts
 | [2221-find-triangular-sum-of-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2553-separate-the-digits-in-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [3360-stone-removal-game](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3360-stone-removal-game/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3838-weighted-word-mapping/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -313,6 +315,7 @@ Repository to solve leetcode problems and concepts
 | [0143-reorder-list](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0143-reorder-list/) | Medium |
 | [0739-daily-temperatures](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0739-daily-temperatures/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
