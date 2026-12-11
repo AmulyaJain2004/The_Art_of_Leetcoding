@@ -113,6 +113,7 @@ Repository to solve leetcode problems and concepts
 | [3838-weighted-word-mapping](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3968-maximum-manhattan-distance-after-all-moves/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -186,6 +187,7 @@ Repository to solve leetcode problems and concepts
 | [3643-flip-square-submatrix-vertically](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3936-minimum-swaps-to-move-zeros-to-end/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
