@@ -14,7 +14,7 @@ public:
         //     return 0;
         // }
         // return (long long)((double)last * (double)slast * pow(10, 5));
-        // TC: O(nlogn) SC: O(2)
+        // TC: O(nlogn) & SC: O(2)
 
         // can be optimized further
         int fmax = INT_MIN;
@@ -29,5 +29,6 @@ public:
             }
         }
         return (long long)((double)fmax * (double)smax * pow(10, 5));
+        // TC: O(n) & SC: O(1)
     }
 };
