@@ -34,6 +34,7 @@ Repository to solve leetcode problems and concepts
 | [0518-coin-change-ii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0518-coin-change-ii/) | Medium |
 | [0645-set-mismatch](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0645-set-mismatch/) | Easy |
 | [0739-daily-temperatures](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0739-daily-temperatures/) | Medium |
+| [0848-shifting-letters](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0848-shifting-letters/) | Medium |
 | [0852-peak-index-in-a-mountain-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0877-stone-game](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0877-stone-game/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
@@ -100,6 +101,7 @@ Repository to solve leetcode problems and concepts
 | [0520-detect-capital](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0520-detect-capital/) | Easy |
 | [0657-robot-return-to-origin](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0796-rotate-string](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0796-rotate-string/) | Easy |
+| [0848-shifting-letters](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0848-shifting-letters/) | Medium |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1758-minimum-changes-to-make-alternating-binary-string/) | Easy |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1784-check-if-binary-string-has-at-most-one-segment-of-ones/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1844-replace-all-digits-with-characters/) | Easy |
@@ -210,6 +212,7 @@ Repository to solve leetcode problems and concepts
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0848-shifting-letters](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0848-shifting-letters/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2574-left-and-right-sum-differences/) | Easy |
