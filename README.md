@@ -37,6 +37,7 @@ Repository to solve leetcode problems and concepts
 | [0848-shifting-letters](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0848-shifting-letters/) | Medium |
 | [0852-peak-index-in-a-mountain-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0877-stone-game](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0877-stone-game/) | Medium |
+| [1267-count-servers-that-communicate](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -88,6 +89,7 @@ Repository to solve leetcode problems and concepts
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0048-rotate-image/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [1267-count-servers-that-communicate](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1582-special-positions-in-a-binary-matrix/) | Easy |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
 | [2906-construct-product-matrix](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2906-construct-product-matrix/) | Medium |
@@ -262,6 +264,7 @@ Repository to solve leetcode problems and concepts
 | ------- | ------- |
 | [0169-majority-element](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0169-majority-element/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1267-count-servers-that-communicate](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [2404-most-frequent-even-element](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2833-furthest-point-from-origin](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2833-furthest-point-from-origin/) | Easy |
 | [3866-first-unique-even-element](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3866-first-unique-even-element/) | Easy |
@@ -376,11 +379,13 @@ Repository to solve leetcode problems and concepts
 | ------- | ------- |
 | [0100-same-tree](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0100-same-tree/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
+| [1267-count-servers-that-communicate](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0100-same-tree/) | Easy |
 | [0322-coin-change](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0322-coin-change/) | Medium |
+| [1267-count-servers-that-communicate](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -475,4 +480,8 @@ Repository to solve leetcode problems and concepts
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0319-bulb-switcher/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1267-count-servers-that-communicate](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1267-count-servers-that-communicate/) | Medium |
 <!---LeetCode Topics End-->
