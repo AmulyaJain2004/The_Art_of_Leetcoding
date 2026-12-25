@@ -20,6 +20,18 @@ public:
                 return i;
             }
         }
-        return -1;
+        return -1; 
+
+        // can be optimized mathematically :D
+        // 1+2+3+...+x = x+(x+1)+...+n
+        // x*(x+1)/2 = n*(n+1)/2 - x*(x-1)/2  
+        // rhs is basically total sum from 1 to n, minus everything before x (1 to x-1)
+        // 2*(x^2) = n*(n+1) or x^2 = n*(n+1)/2 that is sum of n numbers
+        // int sum = n*(n+1)/2;
+        // int x = sqrt(sum);
+        // if(x*x == sum) {
+        //     return x;
+        // }
+        // return -1; 
     }
 };
