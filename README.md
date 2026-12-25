@@ -159,6 +159,7 @@ Repository to solve leetcode problems and concepts
 | [0258-add-digits](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0258-add-digits/) | Easy |
 | [0319-bulb-switcher](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0319-bulb-switcher/) | Medium |
 | [0509-fibonacci-number](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0509-fibonacci-number/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0877-stone-game](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0877-stone-game/) | Medium |
 | [1201-ugly-number-iii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1201-ugly-number-iii/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
@@ -320,6 +321,7 @@ Repository to solve leetcode problems and concepts
 | [0078-subsets](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0078-subsets/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0645-set-mismatch](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0645-set-mismatch/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -381,12 +383,14 @@ Repository to solve leetcode problems and concepts
 | ------- | ------- |
 | [0100-same-tree](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0100-same-tree/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0100-same-tree/) | Easy |
 | [0322-coin-change](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0322-coin-change/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
