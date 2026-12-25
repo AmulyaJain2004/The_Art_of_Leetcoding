@@ -167,6 +167,7 @@ Repository to solve leetcode problems and concepts
 | [1716-calculate-money-in-leetcode-bank](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1716-calculate-money-in-leetcode-bank/) | Easy |
 | [2180-count-integers-with-even-digit-sum](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2221-find-triangular-sum-of-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
+| [2485-find-the-pivot-integer](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2485-find-the-pivot-integer/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3360-stone-removal-game/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3536-maximum-product-of-two-digits/) | Easy |
@@ -220,6 +221,7 @@ Repository to solve leetcode problems and concepts
 | [0848-shifting-letters](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0848-shifting-letters/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [2485-find-the-pivot-integer](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2485-find-the-pivot-integer/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [2906-construct-product-matrix](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2906-construct-product-matrix/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
