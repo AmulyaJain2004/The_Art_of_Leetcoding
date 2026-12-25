@@ -155,6 +155,7 @@ Repository to solve leetcode problems and concepts
 | [0070-climbing-stairs](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0070-climbing-stairs/) | Easy |
 | [0202-happy-number](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0202-happy-number/) | Easy |
 | [0258-add-digits](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0258-add-digits/) | Easy |
+| [0319-bulb-switcher](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0319-bulb-switcher/) | Medium |
 | [0509-fibonacci-number](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0509-fibonacci-number/) | Easy |
 | [0877-stone-game](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0877-stone-game/) | Medium |
 | [1201-ugly-number-iii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1201-ugly-number-iii/) | Medium |
@@ -470,4 +471,8 @@ Repository to solve leetcode problems and concepts
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1201-ugly-number-iii/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
