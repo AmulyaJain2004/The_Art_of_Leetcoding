@@ -7,7 +7,6 @@ public:
         }
         ll low = 1;
         ll high = num/2;
-        bool ans = true;
         while (low <= high) {
             ll mid = low + (high - low) / 2;
             if (mid * mid == num) {
@@ -17,10 +16,9 @@ public:
                 high = mid - 1;
             }
             else {
-                ans = false;
                 low = mid + 1;
             }
         }
-        return ans;
+        return false;
     }
 };
