@@ -52,29 +52,41 @@ public:
                 diff[maxi+1] --;
             }
         }
-        vector<int> status(n, 0);
+        // it can be made space optimized as status is not unnecessary active variable is enough
+        // vector<int> status(n, 0);
         int active = 0;
+        int coveredMaxIdx = -1;
+        int cnt = 0;
         for (int i = 0; i < n; i++) {
             active += diff[i];
+            // if (active > 0) {
+            //     status[i] = 1;
+            // }
+            // instead of above below is more optimized
             if (active > 0) {
-                status[i] = 1;
-            }
-        }
-        int cnt = 0;
-        for (int i = 0; i < n;) {
-            if (status[i] == 1) {
-                i++;
                 continue;
             }
-            int j = i;
-            while (j < n && status[j] == 0) {
-                j ++;
+            if (i <= coveredMaxIdx) {
+                continue;
             }
-            if (i != j) {
-                cnt += (j-i+2)/3;
-                i = j;
-            }
+            cnt ++;
+            coveredMaxIdx = min(n-1, i+2);
         }
+        // for (int i = 0; i < n;) {
+        //     if (status[i] == 1) {
+        //         i++;
+        //         continue;
+        //     }
+        //     int j = i;
+        //     while (j < n && status[j] == 0) {
+        //         j ++;
+        //     }
+        //     if (i != j) {
+        //         cnt += (j-i+2)/3;
+        //         i = j;
+        //     }
+        // }
+
         return cnt;
     }
 };
