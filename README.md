@@ -159,6 +159,7 @@ Repository to solve leetcode problems and concepts
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0007-reverse-integer/) | Medium |
 | [0048-rotate-image](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0048-rotate-image/) | Medium |
+| [0069-sqrtx](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0070-climbing-stairs/) | Easy |
 | [0202-happy-number](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0202-happy-number/) | Easy |
 | [0258-add-digits](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0258-add-digits/) | Easy |
@@ -315,6 +316,7 @@ Repository to solve leetcode problems and concepts
 | ------- | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0069-sqrtx](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0069-sqrtx/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0162-find-peak-element](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0162-find-peak-element/) | Medium |
 | [0278-first-bad-version](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0278-first-bad-version/) | Easy |
@@ -499,4 +501,8 @@ Repository to solve leetcode problems and concepts
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1267-count-servers-that-communicate](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1267-count-servers-that-communicate/) | Medium |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
