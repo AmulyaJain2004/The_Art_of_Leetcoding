@@ -85,6 +85,7 @@ Repository to solve leetcode problems and concepts
 | [3866-first-unique-even-element](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3866-first-unique-even-element/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3936-minimum-swaps-to-move-zeros-to-end/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -229,6 +230,7 @@ Repository to solve leetcode problems and concepts
 | [2574-left-and-right-sum-differences](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [2906-construct-product-matrix](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2906-construct-product-matrix/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
