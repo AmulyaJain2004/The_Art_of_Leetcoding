@@ -74,6 +74,7 @@ Repository to solve leetcode problems and concepts
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3643-flip-square-submatrix-vertically](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
 | [3693-climbing-stairs-ii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3693-climbing-stairs-ii/) | Medium |
@@ -336,6 +337,7 @@ Repository to solve leetcode problems and concepts
 | [0645-set-mismatch](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0645-set-mismatch/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -364,6 +366,7 @@ Repository to solve leetcode problems and concepts
 | [0518-coin-change-ii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0518-coin-change-ii/) | Medium |
 | [0877-stone-game](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0877-stone-game/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3693-climbing-stairs-ii](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3693-climbing-stairs-ii/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
@@ -507,4 +510,16 @@ Repository to solve leetcode problems and concepts
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0069-sqrtx/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->
