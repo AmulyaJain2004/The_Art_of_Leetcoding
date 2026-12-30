@@ -55,6 +55,7 @@ Repository to solve leetcode problems and concepts
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
+| [2085-count-common-words-with-one-occurrence](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
@@ -116,6 +117,7 @@ Repository to solve leetcode problems and concepts
 | [1844-replace-all-digits-with-characters](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2085-count-common-words-with-one-occurrence](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2515-shortest-distance-to-target-string-in-a-circular-array/) | Easy |
@@ -145,6 +147,7 @@ Repository to solve leetcode problems and concepts
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0645-set-mismatch](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0645-set-mismatch/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2085-count-common-words-with-one-occurrence](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2196-create-binary-tree-from-descriptions](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2404-most-frequent-even-element](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2404-most-frequent-even-element/) | Easy |
@@ -283,6 +286,7 @@ Repository to solve leetcode problems and concepts
 | [0347-top-k-frequent-elements](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2085-count-common-words-with-one-occurrence](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2404-most-frequent-even-element](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2833-furthest-point-from-origin](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2833-furthest-point-from-origin/) | Easy |
 | [3866-first-unique-even-element](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3866-first-unique-even-element/) | Easy |
