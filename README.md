@@ -521,6 +521,7 @@ Repository to solve leetcode problems and concepts
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Topological Sort
 | Problem Name | Difficulty |
