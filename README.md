@@ -183,6 +183,7 @@ Repository to solve leetcode problems and concepts
 | [2180-count-integers-with-even-digit-sum](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2221-find-triangular-sum-of-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2485-find-the-pivot-integer](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2485-find-the-pivot-integer/) | Easy |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3222-find-the-winning-player-in-coin-game/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3360-stone-removal-game/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3536-maximum-product-of-two-digits/) | Easy |
@@ -226,6 +227,7 @@ Repository to solve leetcode problems and concepts
 | [2221-find-triangular-sum-of-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2553-separate-the-digits-in-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3222-find-the-winning-player-in-coin-game/) | Easy |
 | [3360-stone-removal-game](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3838-weighted-word-mapping/) | Easy |
@@ -431,6 +433,7 @@ Repository to solve leetcode problems and concepts
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0877-stone-game](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0877-stone-game/) | Medium |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/3222-find-the-winning-player-in-coin-game/) | Easy |
 ## Ternary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
