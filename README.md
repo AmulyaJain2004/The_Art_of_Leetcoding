@@ -61,6 +61,7 @@ Repository to solve leetcode problems and concepts
 | [2161-partition-array-according-to-given-pivot](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
+| [2239-find-closest-number-to-zero](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2239-find-closest-number-to-zero/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2404-most-frequent-even-element](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2404-most-frequent-even-element/) | Easy |
