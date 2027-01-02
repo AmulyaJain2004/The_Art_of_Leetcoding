@@ -115,6 +115,7 @@ Repository to solve leetcode problems and concepts
 | [0848-shifting-letters](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0848-shifting-letters/) | Medium |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1758-minimum-changes-to-make-alternating-binary-string/) | Easy |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1784-check-if-binary-string-has-at-most-one-segment-of-ones/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -147,6 +148,7 @@ Repository to solve leetcode problems and concepts
 | [0347-top-k-frequent-elements](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0645-set-mismatch](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/0645-set-mismatch/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2196-create-binary-tree-from-descriptions](https://github.com/AmulyaJain2004/The_Art_of_Leetcoding/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
